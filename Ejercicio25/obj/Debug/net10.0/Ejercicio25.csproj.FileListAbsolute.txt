@@ -1,0 +1,14 @@
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\bin\Debug\net10.0\Ejercicio25.exe
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\bin\Debug\net10.0\Ejercicio25.deps.json
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\bin\Debug\net10.0\Ejercicio25.runtimeconfig.json
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\bin\Debug\net10.0\Ejercicio25.dll
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\bin\Debug\net10.0\Ejercicio25.pdb
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\Ejercicio25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\Ejercicio25.AssemblyInfoInputs.cache
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\Ejercicio25.AssemblyInfo.cs
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\Ejercicio25.csproj.CoreCompileInputs.cache
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\Ejercicio25.dll
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\refint\Ejercicio25.dll
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\Ejercicio25.pdb
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\Ejercicio25.genruntimeconfig.cache
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio25\obj\Debug\net10.0\ref\Ejercicio25.dll

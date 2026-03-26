@@ -1,0 +1,14 @@
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\bin\Debug\net10.0\Ejercicio16.exe
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\bin\Debug\net10.0\Ejercicio16.deps.json
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\bin\Debug\net10.0\Ejercicio16.runtimeconfig.json
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\bin\Debug\net10.0\Ejercicio16.dll
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\bin\Debug\net10.0\Ejercicio16.pdb
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\Ejercicio16.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\Ejercicio16.AssemblyInfoInputs.cache
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\Ejercicio16.AssemblyInfo.cs
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\Ejercicio16.csproj.CoreCompileInputs.cache
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\Ejercicio16.dll
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\refint\Ejercicio16.dll
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\Ejercicio16.pdb
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\Ejercicio16.genruntimeconfig.cache
+C:\Proyecto Personales\CSharp\netcore-main\netcore-main\Ejercicio16\obj\Debug\net10.0\ref\Ejercicio16.dll
